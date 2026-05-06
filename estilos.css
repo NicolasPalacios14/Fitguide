@@ -1,0 +1,489 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #222;
+    background-color: #252222;
+    font-weight: bold;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: black;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+a{
+    text-decoration: none;
+}
+
+.logo span {
+    color: #cebfbf;
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+
+.logo strong {
+    color: #6ef72e;
+    font-size: 1.5rem;
+}
+
+
+
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+nav a.login {
+    color: #6ef72e;
+}
+
+nav a:hover {
+    color: #2b5f12;
+}
+
+.principal-content {
+    display: flex;          
+    align-items: center;   
+    justify-content: space-between; 
+    gap: 20px;              
+    max-width: 1200px;      
+    margin: 0 auto;         
+    padding: 20px;
+}
+
+.principal-texto {
+    flex: 1; 
+    color:white;
+            
+}
+
+.principal-texto h1{
+    font-size: clamp(2.2rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    margin: 0 0 18px;
+}
+.principal-texto h1 span{
+    color: #6ef72e;
+}
+
+.principal-texto p{
+    line-height: 1.6;
+    max-width: 620px;
+}
+
+.principal-imagen {
+    flex: 1;                
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.principal-imagen img {
+    max-width: 100%;        
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);     
+}
+
+.principal-texto button {
+    margin-top: 20px;
+    background-color: #6ef72e;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.principal-texto button a{
+    color: black;
+    display: inline-block;
+}
+
+.principal-texto button a:hover {
+    background-color: #49bf1d;
+    transform: translateY(-1px);
+}
+
+.sobre-nosotros {
+    background-color: #6ef72e;
+    color: black;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.sobre-nosotros h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.sobre-nosotros p {
+    color: #343435;
+}
+
+.nosotros-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.tarjetas {
+    background-color: black;
+    color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+
+.tarjetas img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.tarjetas h2{
+    padding: 15px;
+    font-size: 1.5rem;
+    height: 100px;
+    margin: 0;
+    color:#6ef72e
+}
+
+.tarjetas p {
+    padding: 15px;
+    font-size: 1rem;
+    height: 100px;
+    color: white;
+}
+
+.contactanos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 60px 10%;
+    align-items: center;
+    background-color: #252222;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font: inherit;
+    background: white;
+}
+
+input:focus, textarea:focus, select:focus{
+    border-color: #6ef72e;
+    box-shadow: 0 0 0 3px rgba(110, 247, 46, 0.25);
+}
+
+button {
+    background: #6ef72e;
+    color: black;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contactanos h2 {
+    color:#6ef72e;
+}
+
+.contactanos p {
+    color: white;
+    line-height: 1.6;
+}
+
+.contactanos-texto {
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start; 
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario button:hover {
+    background-color:#2b5f12;
+}
+
+.footer {
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: black;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    text-align: center;
+    color: #6ef72e;
+}
+.nosotros-tarjetas button {
+    background-color: #6ef72e;
+    color: black;
+    border: #222;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.nosotros-tarjetas button:hover {
+    background-color: #2b5f12;
+}
+
+.auth-main {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    background:
+        radial-gradient(circle at top left, rgba(110,247,46,0.18), transparent 35%),
+        #252222;
+}
+
+.auth-main {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    background: linear-gradient(to bottom,#222,#2b5f12);
+}
+
+.auth-card {
+    width: min(100%, 480px);
+    background: #111;
+    color: white;
+    border: 1px solid rgba(110,247,46,0.35);
+    border-radius: 18px;
+    padding: 34px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+}
+
+.auth-card.registro-card {
+    width: min(100%, 720px);
+}
+
+.auth-card h1 {
+    color: #6ef72e;
+    margin: 0 0 10px;
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.auth-card p {
+    color: #d7d7d7;
+    line-height: 1.5;
+    margin: 0 0 24px;
+}
+
+.auth-card button:hover {
+    background-color: #2b5f12;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    color: #6ef72e;
+    font-size: 0.95rem;
+}
+
+.campo input, .campo select {
+    background: #f7f7f7;
+    color: #111;
+}
+
+.auth-form button {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.auth-link {
+    margin-top: 20px;
+    text-align: center;
+    color: #d7d7d7;
+}
+
+.auth-link a {
+    color: #6ef72e;
+}
+
+
+.boton-secundario:hover {
+    background-color: #6ef72e;
+    color: #111;
+    transform: translateY(-1px);
+}
+
+.auth-link-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.auth-link a:hover {
+    color:#2b5f12;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 16px 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 7px 9px;
+        border-radius: 8px;
+        background: rgba(255,255,255,0.06);
+    }
+
+    .principal-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .principal-texto p {
+        margin-inline: auto;
+    }
+
+    .principal-imagen {
+        justify-content: center;
+    }
+
+    .contactanos {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+    }
+
+    .contactanos-texto {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-weight: 600;
+    }
+
+    header {
+        padding: 14px 12px;
+    }
+
+    .logo span,
+    .logo strong {
+        font-size: 1.35rem;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 0.88rem;
+        padding: 7px 8px;
+    }
+
+    .sobre-nosotros {
+        padding: 50px 5%;
+    }
+
+    .nosotros-tarjetas {
+        gap: 20px;
+    }
+
+    .tarjetas {
+        width: 100%;
+    }
+
+    .tarjetas h2,
+    .tarjetas p {
+        min-height: auto;
+    }
+
+    .auth-main {
+        padding: 35px 12px;
+        align-items: flex-start;
+    }
+
+    .auth-card {
+        padding: 24px 18px;
+        border-radius: 14px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 16px 12px;
+        font-size: 0.85rem;
+    }
+}
+
